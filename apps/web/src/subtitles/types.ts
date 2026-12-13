@@ -5,7 +5,12 @@ import type {
 	TextFontStyle,
 	TextFontWeight,
 } from "@/text/primitives";
-import type { CaptionChunk } from "@/transcription/types";
+
+export interface CaptionChunk {
+	text: string;
+	startTime: number;
+	duration: number;
+}
 
 export interface SubtitlePlacementStyle {
 	verticalAlign?: "top" | "middle" | "bottom";
