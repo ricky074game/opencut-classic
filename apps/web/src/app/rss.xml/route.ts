@@ -14,9 +14,7 @@ export async function GET() {
 			language: "en",
 			image: `${SITE_INFO.openGraphImage}`,
 			favicon: `${SITE_INFO.favicon}`,
-			copyright: `All rights reserved ${new Date().getFullYear()}, ${
-				SITE_INFO.title
-			}`,
+			copyright: `${new Date().getFullYear()} ${SITE_INFO.title}, MIT License`,
 		});
 
 		for (const post of posts) {
